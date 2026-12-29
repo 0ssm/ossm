@@ -24,7 +24,7 @@ export const siteConfig = {
   // 首页卡片的头像和网站图标 Logo ， public/ 下的静态路径，以 / 开头
   // Avatar and site logo for the home profile card. Static paths under public/, starting with /
   // 例 e.g. /avatar.webp 、 /logo.webp
-  avatar: '/pfp.webp',
+  avatar: '/img.webp',
   logo: '/publication.webp',
 
   // 作者 Author name
