@@ -50,7 +50,7 @@ export const siteConfig = {
     { platform: 'github', url: 'https://github.com/0ssm' },
     { platform: 'X', url: 'https://x.com/skmih'},
     { platform: 'Email', url: 'mailto:sumitxit@gmail.com'},
-    { platform: 'Linktree', url: 'https://linktr.ee/0ssm'},
+    { platform: 'Lnk.Bio', url: 'https://lnk.bio/Ossm'},
     { platform: 'rss', url: '/rss.xml' }
   ] as SocialLink[],
 
